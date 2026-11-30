@@ -231,6 +231,7 @@
 | [0037-sudoku-solver](https://github.com/Deepakch003/Leetcode-Solve-Question-/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Deepakch003/Leetcode-Solve-Question-/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/Deepakch003/Leetcode-Solve-Question-/tree/master/0051-n-queens) |
+| [0057-insert-interval](https://github.com/Deepakch003/Leetcode-Solve-Question-/tree/master/0057-insert-interval) |
 | [0078-subsets](https://github.com/Deepakch003/Leetcode-Solve-Question-/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Deepakch003/Leetcode-Solve-Question-/tree/master/0090-subsets-ii) |
 | [0120-triangle](https://github.com/Deepakch003/Leetcode-Solve-Question-/tree/master/0120-triangle) |
